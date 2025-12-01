@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="hero">
+      <video autoplay loop muted id="video-background">
+        <source src="video/ello.mp4" type="video/mp4" />
+      </video>
+
+      <nav class="navbar">
+        <span class="logo">My Portfolio</span>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-toggle" aria-expanded="false" id="menu-button">
+          ☰
+        </button>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Yaman Vaidya</h1>
+        <p>Frontend Developer & UI/UX Enthusiast</p>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a passionate web developer who loves creating beautiful and
+        functional websites. I recently started my journey in web development
+        and I'm excited to learn and grow every day. Currently, I'm mastering
+        HTML and CSS, and I'm starting to explore JavaScript. My goal is to
+        become a skilled full-stack developer and create amazing digital
+        experiences
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-row">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>React</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="projects-grid">
+        <div class="project-card">Project 1</div>
+        <div class="project-card">Project 2</div>
+        <div class="project-card">Project 3</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form id="contact-form-id">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="msg" placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div id="form-message"></div>
+    </section>
+
+    <footer>
+      <p>© 2025 Your Name. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
